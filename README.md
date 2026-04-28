@@ -184,5 +184,5 @@ Deploy dashboard to cloud
 👤 Author
 Kuruva Purushotham
 Data Analyst | Python | SQL | Power BI
-GitHub: https://github.com/kuruvapurushotham
-LinkedIn: www.linkedin.com/in/kuruva-purushotham-50ba13345
+GitHub:https://github.com/Ram-Sitha/Customer_Behvaiour_Analysis
+LinkedIn:www.linkedin.com/in/kurva-ramanjaneyulu-data-analyst
